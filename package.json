@@ -1,0 +1,46 @@
+{
+  "name": "@openlibsdev/audio-editor",
+  "version": "1.0.0",
+  "description": "Engine of a multitrack audio editor: decoding, cutting and joining audio without clicks, fades and volume, live playback, mixdown and export to WAV or MP3, projects in the browser storage.",
+  "type": "module",
+  "main": "./src/audio-editor.js",
+  "module": "./src/audio-editor.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/audio-editor.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "openlibs",
+    "esm",
+    "browser",
+    "audio",
+    "editor"
+  ],
+  "license": "MIT",
+  "author": "OpenLibsDev",
+  "homepage": "https://openlibs.dev/en/app/audio-editor/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenLibsDev/audio-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenLibsDev/audio-editor/issues"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "tone": "^15.0.0"
+  }
+}
