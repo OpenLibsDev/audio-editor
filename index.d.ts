@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/audio-editor 1.0.0
+// Type definitions for @openlibsdev/audio-editor 1.0.1
 // Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/audio-editor/
 /** Engine of a multitrack audio editor: decoding, cutting and joining audio without clicks, fades and volume, live playback, mixdown and export to WAV or MP3, projects in the browser storage. */
 declare const AudioEditor: {

@@ -342,7 +342,7 @@ function loadProjectFromDb(id) {
   });
 }
 
-const APP = { name: "Audio-Editor", version: "1.0.0" };
+const APP = { name: "Audio-Editor", version: "1.0.1" };
 
 var AudioEditor = {
   APP: APP,
