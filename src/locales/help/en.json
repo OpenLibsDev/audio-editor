@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Adding and recording tracks",
+   "In the “Settings” card drop audio files onto the drop area or click it to choose them, or press “Record” to record a new track from the microphone selected next to it. “Clear all” removes every track."
+  ],
+  [
+   "Sound from a video",
+   "Open or drop a video file (MP4, WebM, MKV, MOV) like a sound file: its sound becomes a new track. From another app, send a video and tick “Sound from the video”."
+  ],
+  [
+   "Playback",
+   "Play, Pause and Stop are at the top of the “Tracks” card; the time shows the position and the length of the project. Zoom changes the scale of the timeline, Master volume the level of the whole mix."
+  ],
+  [
+   "Arranging tracks",
+   "Drag the “Start” label of a track to move it in time, or type the start in seconds. The buttons next to the track name move it up or down, duplicate it or remove it."
+  ],
+  [
+   "Volume, panning and fades",
+   "Mute silences a track, Solo plays only the soloed tracks. Vol. and Pan set the level and the stereo position. Fade-in and fade-out are set in seconds or by dragging the handles at the edges of the waveform."
+  ],
+  [
+   "Trimming and cutting",
+   "Drag on the waveform to select a part. “Keep selection only” trims the track to it, “Cut selection” removes it and joins the rest. “Normalize” raises the level to the highest safe value, “Reset all edits” restores the original file."
+  ],
+  [
+   "Export",
+   "Export saves the mix as WAV or MP3 (with a choice of bitrate), or every track as a separate file; the file sounds exactly as the playback. You can also save the project and open it later with Import."
+  ],
+  [
+   "Undo, journal and autosave",
+   "Undo and Redo work for every edit; the Journal lists actions and errors. Your work is saved in the browser automatically: “Restore unsaved work” in the Import window brings it back."
+  ],
+  [
+   "Keyboard shortcuts",
+   "Space — play / pause; ← / → — move 5 seconds; Ctrl+Z — undo; Ctrl+Y — redo."
+  ]
+ ]
+}

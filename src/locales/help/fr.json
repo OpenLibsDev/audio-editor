@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Ajouter et enregistrer des pistes",
+   "Dans la carte « Paramètres », déposez des fichiers audio sur la zone de dépôt ou cliquez dessus pour les choisir, ou appuyez sur « Enregistrer » pour enregistrer une nouvelle piste avec le micro choisi à côté. « Tout effacer » supprime toutes les pistes."
+  ],
+  [
+   "Son d’une vidéo",
+   "Ouvrez ou déposez un fichier vidéo (MP4, WebM, MKV, MOV) comme un fichier son : son audio devient une nouvelle piste. Depuis une autre application, envoyez une vidéo et cochez « Son de la vidéo »."
+  ],
+  [
+   "Lecture",
+   "Lecture, Pause et Stop sont en haut de la carte « Pistes » ; le temps indique la position et la durée du projet. Le zoom change l’échelle de la ligne de temps, le volume général le niveau de tout le mixage."
+  ],
+  [
+   "Disposer les pistes",
+   "Faites glisser l’étiquette « Début » d’une piste pour la déplacer dans le temps, ou saisissez le début en secondes. Les boutons à côté du nom de la piste la montent ou la descendent, la dupliquent ou la suppriment."
+  ],
+  [
+   "Volume, panoramique et fondus",
+   "Muet coupe une piste, Solo ne joue que les pistes en solo. Vol. et Pano règlent le niveau et la position stéréo. Le fondu d’entrée et de sortie se règle en secondes ou en faisant glisser les poignées aux bords de la forme d’onde."
+  ],
+  [
+   "Couper et rogner",
+   "Faites glisser sur la forme d’onde pour sélectionner une partie. « Garder la sélection » réduit la piste à cette partie, « Couper la sélection » la supprime et rejoint le reste. « Normaliser » monte le niveau à la valeur sûre la plus haute, « Annuler toutes les modifications » rétablit le fichier d’origine."
+  ],
+  [
+   "Exporter",
+   "Exporter enregistre le mixage en WAV ou MP3 (avec choix du débit) ou chaque piste dans un fichier distinct ; le fichier sonne exactement comme la lecture. Vous pouvez aussi enregistrer le projet et l’ouvrir plus tard avec Importer."
+  ],
+  [
+   "Annuler, journal et sauvegarde automatique",
+   "Annuler et Rétablir fonctionnent pour chaque modification ; le Journal liste les actions et les erreurs. Votre travail est enregistré automatiquement dans le navigateur : « Restaurer le travail non enregistré » dans la fenêtre Importer le récupère."
+  ],
+  [
+   "Raccourcis clavier",
+   "Espace — lecture / pause ; ← / → — avancer ou reculer de 5 secondes ; Ctrl+Z — annuler ; Ctrl+Y — rétablir."
+  ]
+ ]
+}

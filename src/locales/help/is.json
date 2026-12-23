@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Bæta við og taka upp rásir",
+   "Á spjaldinu „Stillingar“ sleppir þú hljóðskrám á innsetningarsvæðið eða smellir á það til að velja þær, eða ýtir á „Taka upp“ til að taka upp nýja rás með hljóðnemanum sem er valinn við hliðina. „Hreinsa allt“ fjarlægir allar rásir."
+  ],
+  [
+   "Hljóð úr myndskeiði",
+   "Opnið eða dragið myndskeiðsskrá (MP4, WebM, MKV, MOV) eins og hljóðskrá: hljóðið verður ný rás. Úr öðru forriti sendið myndskeið og hakið við „Hljóð úr myndbandinu“."
+  ],
+  [
+   "Spilun",
+   "Spila, Hlé og Stöðva eru efst á spjaldinu „Rásir“; tíminn sýnir staðsetningu og lengd verkefnisins. Aðdráttur breytir kvarða tímalínunnar, aðalhljóðstyrkur styrk allrar blöndunnar."
+  ],
+  [
+   "Raða rásum",
+   "Dragðu merkið „Byrjun“ á rás til að færa hana í tíma, eða sláðu inn byrjunina í sekúndum. Hnapparnir við heiti rásarinnar færa hana upp eða niður, afrita hana eða fjarlægja."
+  ],
+  [
+   "Hljóðstyrkur, hljóðstaða og deyfingar",
+   "Þagga þaggar rás, Sóló spilar aðeins sólórásir. Styrk. og Hljóðstaða stilla styrk og stöðu í víðómi. Innfelling og útfelling eru stilltar í sekúndum eða með því að draga handföngin á jöðrum bylgjuformsins."
+  ],
+  [
+   "Snyrting og klipping",
+   "Dragðu yfir bylgjuformið til að velja hluta. „Halda aðeins vali“ snyrtir rásina að honum, „Klippa val“ fjarlægir hann og tengir afganginn. „Staðla“ hækkar styrkinn í hæsta örugga gildi, „Endurstilla allar breytingar“ endurheimtir upprunalegu skrána."
+  ],
+  [
+   "Útflutningur",
+   "Flytja út vistar blönduna sem WAV eða MP3 (með vali á bitahraða) eða hverja rás sem sérstaka skrá; skráin hljómar nákvæmlega eins og spilunin. Þú getur líka vistað verkefnið og opnað það síðar með Flytja inn."
+  ],
+  [
+   "Afturkalla, dagbók og sjálfvirk vistun",
+   "Afturkalla og Endurgera virka fyrir hverja breytingu; Dagbókin sýnir aðgerðir og villur. Vinnan vistast sjálfkrafa í vafranum: „Endurheimta óvistaða vinnu“ í glugganum Flytja inn sækir hana."
+  ],
+  [
+   "Flýtilyklar",
+   "Bilslá — spila / hlé; ← / → — færa um 5 sekúndur; Ctrl+Z — afturkalla; Ctrl+Y — endurgera."
+  ]
+ ]
+}

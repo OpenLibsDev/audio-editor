@@ -1,0 +1,138 @@
+<!--
+  audio-editor_tpl.html — the template of the audio editor: its blocks in App-Kit's frame
+  (app-kit/app-kit_tpl.html: the title bar, toolbar, heading, the "Settings" and "Result" cards, the windows).
+  audio-editor_ui.js puts it into the page; on the site the server renders the same markup (_inc/tpl.php).
+  Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (audio-editor.html) replaces the block here.
+-->
+
+<!-- a message when something fails (phones have no developer console) -->
+<template data-block="above">
+  <div id="loadError" class="alert alert-danger alert-dismissible fade d-none" role="alert">
+      <span id="loadErrorText"></span>
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+</template>
+
+<!-- play, pause, stop and the tracks -->
+<template data-block="result">
+  <!-- on a narrow screen play, pause and stop fill the line (the time goes under them when it does not fit beside);
+       in a very narrow window only their pictures show -->
+  <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+    <div class="btn-group ae-transport">
+      <button id="btnPlay" type="button" class="btn btn-outline-success"><i class="bi bi-play-fill" aria-hidden="true"></i> <span data-i18n="play">Play</span></button>
+      <button id="btnPause" type="button" class="btn btn-outline-warning"><i class="bi bi-pause-fill" aria-hidden="true"></i> <span data-i18n="pause">Pause</span></button>
+      <button id="btnStop" type="button" class="btn btn-outline-danger"><i class="bi bi-stop-fill" aria-hidden="true"></i> <span data-i18n="stop">Stop</span></button>
+    </div>
+    <span id="timePos" class="ms-auto fw-bold ae-time">00:00 / 00:00</span>
+  </div>
+  <div id="tracksScrollArea" class="overflow-x-auto pb-2">
+    <div id="sharedRuler" class="position-relative mb-1 border-bottom"></div>
+    <div id="tracksContainer"></div>
+  </div>
+  <p id="emptyHint" class="text-secondary small mb-0" data-i18n="empty_hint">No tracks yet; add files in Settings.</p>
+</template>
+
+<template data-block="settings">
+  <div class="ol-pad d-grid gap-3">
+    <div id="dropZone" class="border rounded-3 py-4 px-3 text-center">
+      <i class="bi bi-cloud-arrow-up fs-2 mb-2 d-block" aria-hidden="true"></i>
+      <span data-i18n="drop">Drop audio files (mp3, wav…) or videos to take their sound, or click to choose</span>
+      <input id="fileInput" type="file" accept="audio/*,video/*,.mkv,.mov,.m4v" multiple hidden>
+    </div>
+    <p class="text-secondary small mb-0" data-i18n-html="hotkeys_line">Shortcuts: <kbd>Space</kbd> play/pause, <kbd>←</kbd>/<kbd>→</kbd> seek 5 s, <kbd>Ctrl+Z</kbd>/<kbd>Ctrl+Y</kbd> undo/redo.</p>
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <!-- recording or not: data-ol-states gives the look of each ("on" while it records) -->
+      <button id="btnRecord" type="button" class="btn btn-outline-danger d-inline-flex align-items-center gap-1" data-ol-states="off: btn-outline-danger; on: btn-danger" title="Record a new track from the microphone" data-i18n-title="record_t"><i class="bi bi-mic-fill" aria-hidden="true" data-ol-states="off: bi-mic-fill; on: bi-stop-fill"></i><span data-rec="text">Record</span></button>
+      <label class="visually-hidden" for="micSelect" data-i18n="mic_t">Microphone to record from</label>
+      <!-- {mics}: the microphones of the device, by their names -->
+      <select id="micSelect" class="form-select form-select-sm w-auto mw-100" title="Microphone to record from" data-i18n-title="mic_t"><option value="" data-i18n="mic_default">Default microphone</option><option>{mics}</option></select>
+    </div>
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <span class="small text-secondary"><i class="bi bi-zoom-in" aria-hidden="true"></i> <label class="mb-0" for="zoomRange" data-i18n="zoom_lbl">Zoom (drag the slider)</label></span>
+      <input type="range" id="zoomRange" class="form-range ae-range" min="10" max="300" value="60">
+      <span id="zoomValue" class="small text-secondary">60 px/s</span>
+    </div>
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <span class="small text-secondary"><i class="bi bi-volume-up" aria-hidden="true"></i> <label class="mb-0" for="masterVolume" data-i18n="master_lbl">Master volume</label></span>
+      <input type="range" id="masterVolume" class="form-range ae-range" min="0" max="150" value="100">
+    </div>
+    <div><button id="clearTracks" type="button" class="btn btn-sm btn-outline-danger d-inline-flex align-items-center gap-1"><i class="bi bi-trash" aria-hidden="true"></i><span data-i18n="clear_all">Clear all</span></button></div>
+  </div>
+</template>
+
+<template data-block="export-body">
+  <p class="text-secondary small" data-i18n="exportDesc">Download the result or save the project to continue later.</p>
+  <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+    <label class="small text-secondary" for="exportFormat" data-i18n="format">Format</label>
+    <select id="exportFormat" class="form-select form-select-sm w-auto">
+      <option value="wav">WAV</option>
+      <option value="mp3">MP3</option>
+    </select>
+    <select id="mp3Bitrate" class="form-select form-select-sm w-auto d-none">
+      <option value="128" data-i18n="kbps128">128 kbps</option>
+      <option value="192" data-i18n="kbps192" selected>192 kbps</option>
+      <option value="320" data-i18n="kbps320">320 kbps</option>
+    </select>
+    <div class="form-check form-check-inline mb-0">
+      <input class="form-check-input" type="checkbox" id="exportStems">
+      <label class="form-check-label small" for="exportStems" data-i18n="stems">as separate tracks</label>
+    </div>
+  </div>
+  <div class="d-grid gap-2">
+    <button id="exportWav" type="button" class="btn btn-primary"><i class="bi bi-download me-1" aria-hidden="true"></i><span data-i18n="download">Download</span></button>
+    <button id="exportSaveBtn" type="button" class="btn btn-outline-primary" data-bs-dismiss="modal"><i class="bi bi-save me-1" aria-hidden="true"></i><span data-i18n="exportSave">Save project (.json)</span></button>
+  </div>
+</template>
+
+<!-- a mark of the time ruler above the tracks (the interface copies it per mark and puts it at its time) -->
+<template data-block="ruler-tick"><div class="tick position-absolute top-0 h-100 border-start text-secondary text-nowrap"></div></template>
+
+<!-- a button at work (saving, loading, exporting): it shows this instead of its own content until the work ends -->
+<template data-block="busy"><span class="d-inline-flex align-items-center gap-1"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span data-busy="text"></span></span></template>
+
+<!-- a track (the interface copies it per track) -->
+<template data-block="track">
+  <div class="track-row bg-body border rounded-2 p-3 mb-3">
+    <div class="ae-fix d-flex justify-content-between align-items-center gap-2">
+      <span class="track-name fw-semibold small text-truncate"></span>
+      <span class="text-nowrap">
+        <button type="button" class="btn btn-sm btn-outline-secondary btn-move-up" title="Move up in the list" data-i18n-title="move_up_t"><i class="bi bi-arrow-up"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-secondary btn-move-down" title="Move down in the list" data-i18n-title="move_down_t"><i class="bi bi-arrow-down"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-primary btn-duplicate" title="Duplicate track" data-i18n-title="duplicate_t"><i class="bi bi-files"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-danger btn-remove" title="Remove track" data-i18n-title="remove_t"><i class="bi bi-x-lg"></i></button>
+      </span>
+    </div>
+    <div class="ae-fix">
+      <div class="drag-handle d-inline-flex align-items-center gap-1 rounded-1 bg-body-tertiary small user-select-none mt-1" title="Drag to move the track in time" data-i18n-title="drag_t">
+        <i class="bi bi-arrow-left-right"></i> <span data-i18n="start_lbl">Start:</span> <span class="start-value">0.0s</span> <span data-i18n="drag_hint">drag to move</span>
+      </div>
+    </div>
+    <div class="track-waveform-wrap position-relative my-1">
+      <div class="track-waveform w-100"></div>
+      <div class="trim-mask mask-left position-absolute top-0 bottom-0 pe-none"></div>
+      <div class="trim-mask mask-right position-absolute top-0 bottom-0 pe-none"></div>
+      <div class="fade-triangle fade-in-triangle position-absolute top-0 bottom-0 pe-none"></div>
+      <div class="fade-triangle fade-out-triangle position-absolute top-0 bottom-0 pe-none"></div>
+      <div class="fade-handle fade-in-handle position-absolute top-0 bottom-0" title="Drag: end of the fade-in" data-i18n-title="fadein_handle_t"></div>
+      <div class="fade-handle fade-out-handle position-absolute top-0 bottom-0" title="Drag: start of the fade-out" data-i18n-title="fadeout_handle_t"></div>
+    </div>
+    <div class="ae-fix vu-meter rounded-pill overflow-hidden mt-1 bg-secondary-subtle"><div class="vu-meter-bar h-100"></div></div>
+    <div class="ae-fix track-controls d-flex flex-wrap align-items-center gap-2 small mt-2">
+      <button type="button" class="btn btn-sm btn-outline-secondary btn-mute" title="Mute" data-i18n-title="mute_t" data-i18n="mute_t">Mute</button>
+      <button type="button" class="btn btn-sm btn-outline-secondary btn-solo" title="Solo" data-i18n-title="solo_t" data-i18n="solo_t">Solo</button>
+      <span class="ae-pair d-inline-flex align-items-center gap-1 text-nowrap"><span data-i18n="gain_lbl">Vol.</span><input type="range" class="form-range range-gain" min="0" max="150" value="100"><span class="gain-value">100%</span></span>
+      <span class="ae-pair d-inline-flex align-items-center gap-1 text-nowrap"><span data-i18n="pan_lbl">Pan</span><input type="range" class="form-range range-pan" min="-100" max="100" value="0"><span class="pan-value" data-i18n="pan_center">center</span></span>
+      <span class="ae-pair d-inline-flex align-items-center gap-1 text-nowrap"><span data-i18n="start_s">Start, s</span><input type="number" class="form-control form-control-sm num-input in-start" value="0" min="0" step="0.1"></span>
+      <span class="ae-pair d-inline-flex align-items-center gap-1 text-nowrap"><span data-i18n="fadein_s">Fade-in, s</span><input type="number" class="form-control form-control-sm num-input in-fadein" value="0" min="0" step="0.1"></span>
+      <span class="ae-pair d-inline-flex align-items-center gap-1 text-nowrap"><span data-i18n="fadeout_s">Fade-out, s</span><input type="number" class="form-control form-control-sm num-input in-fadeout" value="0" min="0" step="0.1"></span>
+      <button type="button" class="btn btn-sm btn-outline-primary btn-apply-trim" title="Keep only the selected region, remove the rest" data-i18n-title="keep_t" data-i18n="keep">Keep selection only</button>
+      <button type="button" class="btn btn-sm btn-outline-warning btn-cut-selection" title="Cut out the selected part and join the rest" data-i18n-title="cut_t" data-i18n="cut">Cut selection</button>
+      <button type="button" class="btn btn-sm btn-outline-info btn-normalize" title="Raise/lower the track volume to the highest safe level" data-i18n-title="norm_t" data-i18n="norm">Normalize</button>
+      <button type="button" class="btn btn-sm btn-outline-secondary btn-reset-trim" title="Remove all edits, restore the original file" data-i18n-title="reset_t" data-i18n="reset">Reset all edits</button>
+    </div>
+    <div class="ae-fix small text-secondary mt-1">
+      <span data-i18n="sel_lbl">Selection on waveform:</span> <span class="sel-status" data-i18n="sel_none">none</span> ·
+      <span data-i18n="clip_lbl">Current clip:</span> <span class="trim-status" data-i18n="clip_whole">whole track</span>
+    </div>
+  </div>
+</template>

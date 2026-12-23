@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Dodawanie i nagrywanie ścieżek",
+   "W karcie „Ustawienia” upuść pliki audio na obszar dodawania lub kliknij go, aby je wybrać, albo naciśnij „Nagrywaj”, aby nagrać nową ścieżkę z mikrofonu wybranego obok. „Wyczyść wszystko” usuwa wszystkie ścieżki."
+  ],
+  [
+   "Dźwięk z wideo",
+   "Otwórz lub przeciągnij plik wideo (MP4, WebM, MKV, MOV) tak jak plik dźwiękowy: jego dźwięk stanie się nową ścieżką. Z innej aplikacji wyślij wideo i zaznacz „Dźwięk z filmu”."
+  ],
+  [
+   "Odtwarzanie",
+   "Odtwórz, Pauza i Stop są u góry karty „Ścieżki”; czas pokazuje pozycję i długość projektu. Powiększenie zmienia skalę osi czasu, a głośność główna poziom całego miksu."
+  ],
+  [
+   "Układanie ścieżek",
+   "Przeciągnij etykietę „Początek” ścieżki, aby przesunąć ją w czasie, lub wpisz początek w sekundach. Przyciski obok nazwy ścieżki przesuwają ją w górę lub w dół, duplikują albo usuwają."
+  ],
+  [
+   "Głośność, panorama i wyciszenia",
+   "Wycisz wycisza ścieżkę, Solo odtwarza tylko ścieżki solo. Gł. i Panorama ustawiają poziom i pozycję w stereo. Narastanie i wyciszanie ustawia się w sekundach lub przeciągając uchwyty na brzegach przebiegu."
+  ],
+  [
+   "Przycinanie i wycinanie",
+   "Przeciągnij po przebiegu, aby zaznaczyć fragment. „Zostaw tylko zaznaczenie” przycina ścieżkę do niego, „Wytnij zaznaczenie” usuwa go i łączy resztę. „Normalizuj” podnosi poziom do najwyższej bezpiecznej wartości, „Cofnij wszystkie zmiany” przywraca oryginalny plik."
+  ],
+  [
+   "Eksport",
+   "Eksport zapisuje miks jako WAV lub MP3 (z wyborem przepływności) albo każdą ścieżkę jako osobny plik; plik brzmi dokładnie tak jak odtwarzanie. Możesz też zapisać projekt i otworzyć go później przez Import."
+  ],
+  [
+   "Cofanie, dziennik i autozapis",
+   "Cofnij i Ponów działają dla każdej zmiany; Dziennik pokazuje działania i błędy. Praca zapisuje się automatycznie w przeglądarce: „Przywróć niezapisaną pracę” w oknie Importu ją odzyskuje."
+  ],
+  [
+   "Skróty klawiszowe",
+   "Spacja — odtwarzanie / pauza; ← / → — przesunięcie o 5 sekund; Ctrl+Z — cofnij; Ctrl+Y — ponów."
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Aggiungere e registrare tracce",
+   "Nella scheda «Impostazioni» trascina i file audio nell’area di caricamento o fai clic su di essa per sceglierli, oppure premi «Registra» per registrare una nuova traccia con il microfono scelto accanto. «Cancella tutto» rimuove tutte le tracce."
+  ],
+  [
+   "Audio da un video",
+   "Aprite o trascinate un file video (MP4, WebM, MKV, MOV) come un file audio: il suo audio diventa una nuova traccia. Da un’altra app inviate un video e spuntate «Audio del video»."
+  ],
+  [
+   "Riproduzione",
+   "Riproduci, Pausa e Stop sono in cima alla scheda «Tracce»; il tempo mostra la posizione e la durata del progetto. Lo zoom cambia la scala della timeline, il volume generale il livello di tutto il mix."
+  ],
+  [
+   "Disporre le tracce",
+   "Trascina l’etichetta «Inizio» di una traccia per spostarla nel tempo, o digita l’inizio in secondi. I pulsanti accanto al nome della traccia la spostano su o giù, la duplicano o la rimuovono."
+  ],
+  [
+   "Volume, panoramica e dissolvenze",
+   "Muto silenzia una traccia, Solo riproduce solo le tracce in solo. Vol. e Pan impostano livello e posizione stereo. Dissolvenza in entrata e in uscita si impostano in secondi o trascinando le maniglie ai bordi della forma d’onda."
+  ],
+  [
+   "Tagliare e rifilare",
+   "Trascina sulla forma d’onda per selezionare una parte. «Tieni solo la selezione» rifila la traccia a quella parte, «Taglia la selezione» la rimuove e unisce il resto. «Normalizza» alza il livello al valore sicuro più alto, «Annulla tutte le modifiche» ripristina il file originale."
+  ],
+  [
+   "Esportazione",
+   "Esporta salva il mix in WAV o MP3 (con scelta del bitrate) o ogni traccia in un file separato; il file suona esattamente come la riproduzione. Puoi anche salvare il progetto e aprirlo più tardi con Importa."
+  ],
+  [
+   "Annulla, registro e salvataggio automatico",
+   "Annulla e Ripeti funzionano per ogni modifica; il Registro elenca azioni ed errori. Il lavoro viene salvato automaticamente nel browser: «Ripristina il lavoro non salvato» nella finestra Importa lo recupera."
+  ],
+  [
+   "Scorciatoie da tastiera",
+   "Spazio — riproduci / pausa; ← / → — sposta di 5 secondi; Ctrl+Z — annulla; Ctrl+Y — ripeti."
+  ]
+ ]
+}

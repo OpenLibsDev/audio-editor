@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/audio-editor",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Engine of a multitrack audio editor: decoding, cutting and joining audio without clicks, fades and volume, live playback, mixdown and export to WAV or MP3, projects in the browser storage.",
   "type": "module",
   "main": "./src/audio-editor.js",
@@ -10,11 +10,19 @@
     ".": {
       "types": "./index.d.ts",
       "import": "./src/audio-editor.js"
-    }
+    },
+    "./ui": {
+      "types": "./ui.d.ts",
+      "import": "./src/audio-editor_ui.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
   },
   "files": [
     "src",
+    "demo",
     "index.d.ts",
+    "ui.d.ts",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
@@ -26,12 +34,17 @@
     "openlibs",
     "esm",
     "browser",
+    "bootstrap",
+    "i18n",
     "audio",
     "editor"
   ],
   "license": "MIT",
-  "author": "OpenLibsDev",
-  "homepage": "https://openlibs.dev/en/app/audio-editor/",
+  "author": {
+    "name": "OpenLibs",
+    "url": "https://openlibs.dev"
+  },
+  "homepage": "https://openlibs.dev/en/lib/audio-editor/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/OpenLibsDev/audio-editor.git"
@@ -41,6 +54,22 @@
   },
   "dependencies": {
     "@breezystack/lamejs": "^1.2.7",
-    "tone": "^15.0.0"
+    "tone": "^15.5.66"
+  },
+  "peerDependencies": {
+    "@openlibsdev/app-kit": "^1.0.0",
+    "@openlibsdev/image-forge": "^1.1.0",
+    "wavesurfer.js": "^7.12.12"
+  },
+  "peerDependenciesMeta": {
+    "@openlibsdev/app-kit": {
+      "optional": true
+    },
+    "@openlibsdev/image-forge": {
+      "optional": true
+    },
+    "wavesurfer.js": {
+      "optional": true
+    }
   }
 }

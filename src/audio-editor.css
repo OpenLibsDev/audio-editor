@@ -1,0 +1,54 @@
+/* audio-editor: only what Bootstrap utilities do not cover; spacing, borders,
+   backgrounds and flex are Bootstrap classes in audio-editor.html. */
+
+.ae-accent{color:var(--bs-orange)}
+.ae-range{width:140px}
+.ae-time{font-variant-numeric:tabular-nums}
+
+/* file drop area: the border is .border, only its style is here */
+#dropZone{--bs-border-style:dashed;--bs-border-width:2px;cursor:pointer;transition:background-color .15s ease,border-color .15s ease}
+#dropZone:hover,#dropZone.drag-enter{--bs-border-color:var(--bs-orange);background-color:var(--bs-tertiary-bg)}
+
+
+/* shared time ruler */
+#sharedRuler{height:22px;cursor:pointer}
+.tick{font-size:10px;padding-left:3px}
+
+/* a track stretches to its waveform width, but not narrower than the editor */
+.track-row{width:max-content;min-width:100%}
+/* the tracks scroll sideways together under the shared ruler; each track's name, buttons, level, settings and status
+   stay in view at the editor's width and wrap there (1rem + 1px: the row's padding and border) */
+#tracksScrollArea{container-type:inline-size}
+.ae-fix{position:sticky;left:calc(1rem + 1px);width:calc(100cqw - 2rem - 2px)}
+.track-waveform-wrap{width:max-content}
+.drag-handle{cursor:grab;border:1px dashed var(--bs-border-color);padding:2px 8px;touch-action:none;width:fit-content}
+.drag-handle:active{cursor:grabbing}
+
+/* trim masks, fade triangles and handles over the waveform: left/right/width
+   are changed by JS, so these are plain rules without !important */
+.trim-mask{width:0;background:rgba(0,0,0,.45);z-index:5}
+.mask-left{left:0}
+.mask-right{right:0}
+.fade-triangle{width:0;background:rgba(var(--bs-primary-rgb),.12);z-index:4}
+.fade-in-triangle{left:0}
+.fade-out-triangle{right:0}
+.fade-handle{width:2px;background:rgba(var(--bs-primary-rgb),.85);cursor:ew-resize;z-index:7;touch-action:none}
+.fade-in-handle{left:0}
+.fade-out-handle{right:0}
+.fade-handle::before{content:"";position:absolute;top:-2px;left:-6px;width:14px;height:14px;border-radius:50%;background:var(--bs-primary);border:2px solid #fff;box-shadow:0 0 2px rgba(0,0,0,.5)}
+
+/* level meter */
+.vu-meter{height:6px}
+.vu-meter-bar{width:0;background:linear-gradient(to right,#28a745,#ffc107 70%,#dc3545 90%);transition:width .05s linear}
+
+.track-controls .form-range{width:100px}
+.track-controls .num-input{width:70px}
+
+/* active Mute/Solo: red and yellow instead of the grey .active */
+.btn-mute{--bs-btn-active-bg:var(--bs-danger);--bs-btn-active-border-color:var(--bs-danger);--bs-btn-active-color:#fff}
+.btn-solo{--bs-btn-active-bg:var(--bs-warning);--bs-btn-active-border-color:var(--bs-warning);--bs-btn-active-color:#000}
+
+/* play, pause, stop: on a phone they fill the line; in a very narrow window (the OS on a phone) only their pictures,
+   the words stay for screen readers */
+@media (max-width:575.98px){.ae-transport{flex:1 1 auto}.ae-transport>.btn{flex:1 1 auto}}
+@media (max-width:299.98px){.ae-transport>.btn>span{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}}

@@ -1,9 +1,10 @@
-// Type definitions for @openlibsdev/audio-editor 1.0.1
-// Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/audio-editor/
+// Type definitions for @openlibsdev/audio-editor 1.1.0: the library (src/audio-editor.js).
+// Made from the library's own exports. Documentation: https://openlibs.dev/en/lib/audio-editor/
+
 /** Engine of a multitrack audio editor: decoding, cutting and joining audio without clicks, fades and volume, live playback, mixdown and export to WAV or MP3, projects in the browser storage. */
 declare const AudioEditor: {
   /** Name and version of the library: {name, version}. */
-  readonly APP: Record<string, any>;
+  readonly APP: { readonly name: string; readonly version: string; readonly created?: string; readonly [key: string]: any };
   /** Encodes an AudioBuffer to an MP3 Blob at the given bitrate. */
   readonly audioBufferToMp3: (buffer?: any, kbps?: any) => any;
   /** Encodes an AudioBuffer to a WAV Blob. */

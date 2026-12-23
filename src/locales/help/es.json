@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Añadir y grabar pistas",
+   "En la tarjeta «Ajustes» suelta archivos de audio en la zona de carga o haz clic en ella para elegirlos, o pulsa «Grabar» para grabar una pista nueva con el micrófono elegido al lado. «Borrar todo» elimina todas las pistas."
+  ],
+  [
+   "Sonido de un vídeo",
+   "Abra o arrastre un archivo de vídeo (MP4, WebM, MKV, MOV) como uno de sonido: su sonido se convierte en una pista nueva. Desde otra aplicación, envíe un vídeo y marque «Sonido del vídeo»."
+  ],
+  [
+   "Reproducción",
+   "Reproducir, Pausa y Detener están arriba en la tarjeta «Pistas»; el tiempo muestra la posición y la duración del proyecto. El zoom cambia la escala de la línea de tiempo y el volumen general el nivel de toda la mezcla."
+  ],
+  [
+   "Colocar las pistas",
+   "Arrastra la etiqueta «Inicio» de una pista para moverla en el tiempo o escribe el inicio en segundos. Los botones junto al nombre de la pista la suben o la bajan, la duplican o la eliminan."
+  ],
+  [
+   "Volumen, panorama y fundidos",
+   "Silenciar silencia una pista y Solo reproduce solo las pistas en solo. Vol. y Panorama fijan el nivel y la posición estéreo. El fundido de entrada y de salida se fija en segundos o arrastrando los tiradores de los bordes de la forma de onda."
+  ],
+  [
+   "Recortar y cortar",
+   "Arrastra sobre la forma de onda para seleccionar una parte. «Conservar solo la selección» recorta la pista a ella, «Cortar la selección» la elimina y une el resto. «Normalizar» sube el nivel al máximo seguro y «Restablecer todas las ediciones» recupera el archivo original."
+  ],
+  [
+   "Exportar",
+   "Exportar guarda la mezcla en WAV o MP3 (con elección de tasa de bits) o cada pista en un archivo aparte; el archivo suena exactamente como la reproducción. También puedes guardar el proyecto y abrirlo más tarde con Importar."
+  ],
+  [
+   "Deshacer, diario y guardado automático",
+   "Deshacer y Rehacer funcionan para cada edición; el Diario muestra acciones y errores. Tu trabajo se guarda automáticamente en el navegador: «Restaurar el trabajo no guardado» en la ventana Importar lo recupera."
+  ],
+  [
+   "Atajos de teclado",
+   "Espacio — reproducir / pausa; ← / → — moverse 5 segundos; Ctrl+Z — deshacer; Ctrl+Y — rehacer."
+  ]
+ ]
+}

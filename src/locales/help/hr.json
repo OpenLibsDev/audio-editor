@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Dodavanje i snimanje zapisa",
+   "U kartici „Postavke” ispustite zvučne datoteke na područje za datoteke ili kliknite na njega da ih odaberete, ili pritisnite „Snimi” da snimite novi zapis s mikrofona odabranog pored. „Očisti sve” uklanja sve zapise."
+  ],
+  [
+   "Zvuk iz videa",
+   "Otvorite ili povucite video datoteku (MP4, WebM, MKV, MOV) kao zvučnu: njezin zvuk postaje novi zapis. Iz druge aplikacije pošaljite video i označite „Zvuk iz videa”."
+  ],
+  [
+   "Reprodukcija",
+   "Reproduciraj, Pauza i Stop su na vrhu kartice „Zapisi”; vrijeme prikazuje položaj i duljinu projekta. Zumiranje mijenja mjerilo vremenske crte, a ukupna glasnoća razinu cijele mješavine."
+  ],
+  [
+   "Raspored zapisa",
+   "Povucite oznaku „Početak” zapisa da ga pomaknete u vremenu ili upišite početak u sekundama. Gumbi pored naziva zapisa pomiču ga gore ili dolje, dupliciraju ga ili uklanjaju."
+  ],
+  [
+   "Glasnoća, panorama i utišavanja",
+   "Bez zvuka utišava zapis, Solo reproducira samo solo zapise. Glas. i Panorama postavljaju razinu i položaj u stereu. Pojačavanje i utišavanje postavljaju se u sekundama ili povlačenjem ručica na rubovima valnog oblika."
+  ],
+  [
+   "Skraćivanje i izrezivanje",
+   "Povucite po valnom obliku da odaberete dio. „Zadrži samo odabrano” skraćuje zapis na njega, „Izreži odabrano” ga uklanja i spaja ostatak. „Normaliziraj” podiže razinu na najvišu sigurnu vrijednost, „Poništi sve izmjene” vraća izvornu datoteku."
+  ],
+  [
+   "Izvoz",
+   "Izvoz sprema mješavinu kao WAV ili MP3 (uz odabir brzine prijenosa) ili svaki zapis kao zasebnu datoteku; datoteka zvuči točno kao reprodukcija. Projekt možete i spremiti te ga kasnije otvoriti preko Uvoza."
+  ],
+  [
+   "Poništavanje, dnevnik i automatsko spremanje",
+   "Poništi i Ponovi rade za svaku izmjenu; Dnevnik prikazuje radnje i pogreške. Rad se automatski sprema u pregledniku: „Vrati nespremljeni rad” u prozoru Uvoza vraća ga."
+  ],
+  [
+   "Tipkovnički prečaci",
+   "Razmaknica — reprodukcija / pauza; ← / → — pomak za 5 sekundi; Ctrl+Z — poništi; Ctrl+Y — ponovi."
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Kanal ekleme ve kaydetme",
+   "«Ayarlar» kartında ses dosyalarını yükleme alanına bırakın veya seçmek için alana tıklayın ya da yanında seçili mikrofondan yeni bir kanal kaydetmek için «Kaydet»e basın. «Tümünü temizle» tüm kanalları kaldırır."
+  ],
+  [
+   "Videodan ses",
+   "Bir video dosyasını (MP4, WebM, MKV, MOV) ses dosyası gibi açın veya sürükleyin: sesi yeni bir parça olur. Başka bir uygulamadan video gönderip “Videodan ses” işaretleyin."
+  ],
+  [
+   "Oynatma",
+   "Oynat, Duraklat ve Durdur «Kanallar» kartının üstündedir; zaman konumu ve projenin uzunluğunu gösterir. Yakınlaştırma zaman çizelgesinin ölçeğini, ana ses düzeyi tüm miksin seviyesini değiştirir."
+  ],
+  [
+   "Kanalları düzenleme",
+   "Bir kanalı zamanda kaydırmak için «Başlangıç» etiketini sürükleyin veya başlangıcı saniye cinsinden yazın. Kanal adının yanındaki düğmeler onu yukarı veya aşağı taşır, çoğaltır ya da kaldırır."
+  ],
+  [
+   "Ses düzeyi, pan ve geçişler",
+   "Sessiz bir kanalı susturur, Solo yalnızca solo kanalları çalar. Ses ve Pan seviyeyi ve stereo konumunu belirler. Açılış ve kapanış geçişleri saniye cinsinden veya dalga biçiminin kenarlarındaki tutamaçlar sürüklenerek ayarlanır."
+  ],
+  [
+   "Kırpma ve kesme",
+   "Bir bölüm seçmek için dalga biçimi üzerinde sürükleyin. «Yalnızca seçimi tut» kanalı ona kırpar, «Seçimi kes» onu kaldırıp kalanı birleştirir. «Normalleştir» seviyeyi en yüksek güvenli değere çıkarır, «Tüm düzenlemeleri sıfırla» özgün dosyayı geri getirir."
+  ],
+  [
+   "Dışa aktarma",
+   "Dışa aktar miksi WAV veya MP3 olarak (bit hızı seçimiyle) ya da her kanalı ayrı bir dosya olarak kaydeder; dosya tam olarak oynatmadaki gibi duyulur. Projeyi de kaydedip daha sonra İçe aktar ile açabilirsiniz."
+  ],
+  [
+   "Geri alma, günlük ve otomatik kayıt",
+   "Geri al ve Yinele her düzenleme için çalışır; Günlük işlemleri ve hataları gösterir. Çalışmanız tarayıcıda otomatik olarak kaydedilir: İçe aktar penceresindeki «Kaydedilmemiş çalışmayı geri yükle» onu geri getirir."
+  ],
+  [
+   "Klavye kısayolları",
+   "Boşluk — oynat / duraklat; ← / → — 5 saniye ilerle veya geri git; Ctrl+Z — geri al; Ctrl+Y — yinele."
+  ]
+ ]
+}

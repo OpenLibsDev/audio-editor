@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Shtimi dhe regjistrimi i pistave",
+   "Në kartën «Cilësimet» lëshoni skedarë audio në zonën e ngarkimit ose klikojeni për t’i zgjedhur, ose shtypni «Regjistro» për të regjistruar një pistë të re nga mikrofoni i zgjedhur pranë. «Pastro të gjitha» heq të gjitha pistat."
+  ],
+  [
+   "Zë nga një video",
+   "Hapni ose tërhiqni një skedar video (MP4, WebM, MKV, MOV) si një skedar zëri: zëri i tij bëhet pistë e re. Nga një aplikacion tjetër dërgoni një video dhe shënoni «Tingulli nga videoja»."
+  ],
+  [
+   "Luajtja",
+   "Luaj, Pauzë dhe Ndalo janë në krye të kartës «Pistat»; koha tregon pozicionin dhe kohëzgjatjen e projektit. Zmadhimi ndryshon shkallën e vijës kohore, volumi i përgjithshëm nivelin e gjithë përzierjes."
+  ],
+  [
+   "Renditja e pistave",
+   "Tërhiqni etiketën «Fillimi» të një piste për ta zhvendosur në kohë, ose shkruani fillimin në sekonda. Butonat pranë emrit të pistës e lëvizin lart ose poshtë, e dyfishojnë ose e heqin."
+  ],
+  [
+   "Volumi, panorama dhe zbehjet",
+   "Pa zë hesht një pistë, Solo luan vetëm pistat solo. Vol. dhe Panorama caktojnë nivelin dhe pozicionin stereo. Shfaqja dhe zbehja caktohen në sekonda ose duke tërhequr dorezat në skajet e formës së valës."
+  ],
+  [
+   "Shkurtimi dhe prerja",
+   "Tërhiqni mbi formën e valës për të përzgjedhur një pjesë. «Mbaj vetëm përzgjedhjen» e shkurton pistën në të, «Pri përzgjedhjen» e heq dhe bashkon pjesën tjetër. «Normalizo» e ngre nivelin në vlerën më të lartë të sigurt, «Rivendos të gjitha ndryshimet» kthen skedarin origjinal."
+  ],
+  [
+   "Eksporti",
+   "Eksporti e ruan përzierjen si WAV ose MP3 (me zgjedhje të shpejtësisë së biteve) ose çdo pistë si skedar më vete; skedari tingëllon njësoj si luajtja. Mund ta ruani edhe projektin dhe ta hapni më vonë me Import."
+  ],
+  [
+   "Zhbërja, ditari dhe ruajtja automatike",
+   "Zhbëj dhe Ribëj punojnë për çdo ndryshim; Ditari tregon veprimet dhe gabimet. Puna ruhet automatikisht në shfletues: «Rikthe punën e paruajtur» në dritaren Import e kthen."
+  ],
+  [
+   "Shkurtore tastiere",
+   "Hapësira — luaj / pauzë; ← / → — lëvizje 5 sekonda; Ctrl+Z — zhbëj; Ctrl+Y — ribëj."
+  ]
+ ]
+}

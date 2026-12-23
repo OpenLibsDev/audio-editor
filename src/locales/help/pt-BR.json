@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Adicionar e gravar faixas",
+   "No cartão “Configurações” solte arquivos de áudio na área de carregamento ou clique nela para os escolher, ou pressione “Gravar” para gravar uma nova faixa com o microfone escolhido ao lado. “Limpar tudo” remove todas as faixas."
+  ],
+  [
+   "Som de um vídeo",
+   "Abra ou arraste um arquivo de vídeo (MP4, WebM, MKV, MOV) como um arquivo de som: o som dele vira uma nova faixa. De outro aplicativo, envie um vídeo e marque “Som do vídeo”."
+  ],
+  [
+   "Reprodução",
+   "Reproduzir, Pausa e Parar estão no topo do cartão “Faixas”; o tempo mostra a posição e a duração do projeto. O zoom muda a escala da linha de tempo e o volume geral o nível de toda a mistura."
+  ],
+  [
+   "Organizar as faixas",
+   "Arraste a etiqueta “Início” de uma faixa para a mover no tempo, ou escreva o início em segundos. Os botões junto ao nome da faixa movem-na para cima ou para baixo, duplicam-na ou removem-na."
+  ],
+  [
+   "Volume, panorâmica e desvanecimentos",
+   "Sem som silencia uma faixa e Solo reproduz só as faixas a solo. Vol. e Pan definem o nível e a posição estéreo. O aparecimento e o desvanecimento definem-se em segundos ou arrastando as pegas nas margens da forma de onda."
+  ],
+  [
+   "Aparar e cortar",
+   "Arraste sobre a forma de onda para selecionar uma parte. “Manter só a seleção” apara a faixa a essa parte, “Cortar a seleção” remove-a e junta o resto. “Normalizar” sobe o nível para o valor seguro mais alto e “Repor todas as edições” restaura o arquivo original."
+  ],
+  [
+   "Exportar",
+   "Exportar salva a mistura em WAV ou MP3 (com escolha da taxa de bits) ou cada faixa em um arquivo separado; o arquivo soa exatamente como a reprodução. Também pode salvar o projeto e abri-lo mais tarde com Importar."
+  ],
+  [
+   "Desfazer, diário e gravação automática",
+   "Desfazer e Refazer funcionam para todas as edições; o Registro lista ações e erros. Seu é salvo automaticamente no navegador: “Restaurar trabalho não salvo” na janela Importar recupera-o."
+  ],
+  [
+   "Atalhos de teclado",
+   "Espaço — reproduzir / pausa; ← / → — andar 5 segundos; Ctrl+Z — desfazer; Ctrl+Y — refazer."
+  ]
+ ]
+}

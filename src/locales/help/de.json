@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Spuren hinzufügen und aufnehmen",
+   "Ziehen Sie in der Karte „Einstellungen“ Audiodateien in den Ablagebereich oder klicken Sie darauf, um sie zu wählen, oder drücken Sie „Aufnahme“, um eine neue Spur mit dem daneben gewählten Mikrofon aufzunehmen. „Alles löschen“ entfernt alle Spuren."
+  ],
+  [
+   "Ton aus einem Video",
+   "Öffnen oder ziehen Sie eine Videodatei (MP4, WebM, MKV, MOV) wie eine Tondatei hierher: Ihr Ton wird eine neue Spur. Aus einer anderen App senden Sie ein Video und haken „Ton aus dem Video“ an."
+  ],
+  [
+   "Wiedergabe",
+   "Abspielen, Pause und Stopp sind oben in der Karte „Spuren“; die Zeit zeigt die Position und die Länge des Projekts. Zoom ändert den Maßstab der Zeitleiste, Gesamtlautstärke den Pegel des ganzen Mixes."
+  ],
+  [
+   "Spuren anordnen",
+   "Ziehen Sie die Marke „Start“ einer Spur, um sie zeitlich zu verschieben, oder geben Sie den Start in Sekunden ein. Die Tasten neben dem Spurnamen verschieben sie nach oben oder unten, duplizieren oder entfernen sie."
+  ],
+  [
+   "Lautstärke, Panorama und Blenden",
+   "Stumm schaltet eine Spur stumm, Solo spielt nur die Solo-Spuren. Laut. und Panorama legen Pegel und Stereoposition fest. Ein- und Ausblenden werden in Sekunden eingestellt oder durch Ziehen der Griffe an den Rändern der Wellenform."
+  ],
+  [
+   "Kürzen und Ausschneiden",
+   "Ziehen Sie über die Wellenform, um einen Teil auszuwählen. „Nur Auswahl behalten“ kürzt die Spur darauf, „Auswahl ausschneiden“ entfernt ihn und fügt den Rest zusammen. „Normalisieren“ hebt den Pegel auf den höchsten sicheren Wert, „Alle Änderungen zurücksetzen“ stellt die Originaldatei wieder her."
+  ],
+  [
+   "Export",
+   "Export speichert den Mix als WAV oder MP3 (mit Wahl der Bitrate) oder jede Spur als eigene Datei; die Datei klingt genau wie die Wiedergabe. Sie können auch das Projekt speichern und später mit Import öffnen."
+  ],
+  [
+   "Rückgängig, Journal und automatisches Speichern",
+   "Rückgängig und Wiederholen funktionieren für jede Bearbeitung; das Journal listet Aktionen und Fehler. Ihre Arbeit wird automatisch im Browser gespeichert: „Nicht gespeicherte Arbeit wiederherstellen“ im Import-Fenster holt sie zurück."
+  ],
+  [
+   "Tastenkürzel",
+   "Leertaste — Wiedergabe / Pause; ← / → — 5 Sekunden springen; Strg+Z — rückgängig; Strg+Y — wiederholen."
+  ]
+ ]
+}

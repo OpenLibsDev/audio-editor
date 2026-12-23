@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pistak gehitzea eta grabatzea",
+   "«Ezarpenak» txartelean jaregin audio-fitxategiak kargatzeko eremuan edo egin klik bertan aukeratzeko, edo sakatu «Grabatu» ondoan hautatutako mikrofonotik pista berri bat grabatzeko. «Garbitu dena» aukerak pista guztiak kentzen ditu."
+  ],
+  [
+   "Bideo bateko soinua",
+   "Ireki edo arrastatu bideo-fitxategi bat (MP4, WebM, MKV, MOV) soinu-fitxategi bat bezala: bere soinua pista berri bihurtzen da. Beste aplikazio batetik, bidali bideo bat eta markatu «Bideoaren soinua»."
+  ],
+  [
+   "Erreprodukzioa",
+   "Erreproduzitu, Pausatu eta Gelditu «Pistak» txartelaren goialdean daude; denborak posizioa eta proiektuaren iraupena erakusten ditu. Zoomak denbora-lerroaren eskala aldatzen du, bolumen orokorrak nahasketa osoaren maila."
+  ],
+  [
+   "Pistak antolatzea",
+   "Arrastatu pista baten «Hasiera» etiketa denboran mugitzeko, edo idatzi hasiera segundotan. Pistaren izenaren ondoko botoiek gora edo behera mugitzen dute, bikoizten edo kentzen dute."
+  ],
+  [
+   "Bolumena, panoramika eta iraungitzeak",
+   "Isilarazi aukerak pista bat isilarazten du, Bakarka-k solo dauden pistak bakarrik erreproduzitzen ditu. Bol. eta Panoramika aukerek maila eta posizio estereoa ezartzen dituzte. Hasierako eta amaierako iraungitzea segundotan ezartzen da edo uhin-formaren ertzetako heldulekuak arrastatuz."
+  ],
+  [
+   "Moztea eta ebakitzea",
+   "Arrastatu uhin-formaren gainean zati bat hautatzeko. «Gorde hautapena soilik» aukerak pista hartara mozten du, «Ebaki hautapena» aukerak kendu eta gainerakoa elkartzen du. «Normalizatu» aukerak maila balio seguru altuenera igotzen du, «Berrezarri edizio guztiak» aukerak jatorrizko fitxategia itzultzen du."
+  ],
+  [
+   "Esportatu",
+   "Esportatuk nahasketa WAV edo MP3 gisa gordetzen du (bit-tasa aukeratuz) edo pista bakoitza fitxategi bereizi gisa; fitxategiak erreprodukzioan bezala entzuten da. Proiektua ere gorde dezakezu eta geroago Inportatu bidez ireki."
+  ],
+  [
+   "Desegin, egunkaria eta gordetze automatikoa",
+   "Desegin eta Berregin edizio guztietarako dabiltza; Egunkariak ekintzak eta erroreak erakusten ditu. Lana nabigatzailean automatikoki gordetzen da: Inportatu leihoko «Leheneratu gorde gabeko lana» aukerak itzultzen du."
+  ],
+  [
+   "Laster-teklak",
+   "Zuriunea — erreproduzitu / pausatu; ← / → — 5 segundo mugitu; Ctrl+Z — desegin; Ctrl+Y — berregin."
+  ]
+ ]
+}

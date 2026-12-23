@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Přidání a nahrávání stop",
+   "V kartě „Nastavení“ přetáhněte zvukové soubory do oblasti pro soubory nebo na ni klikněte a vyberte je, nebo stiskněte „Nahrát“ a nahrajte novou stopu z mikrofonu zvoleného vedle. „Vymazat vše“ odstraní všechny stopy."
+  ],
+  [
+   "Zvuk z videa",
+   "Otevřete nebo přetáhněte videosoubor (MP4, WebM, MKV, MOV) stejně jako zvukový: jeho zvuk se stane novou stopou. Z jiné aplikace pošlete video a zaškrtněte „Zvuk z videa“."
+  ],
+  [
+   "Přehrávání",
+   "Přehrát, Pauza a Stop jsou nahoře v kartě „Stopy“; čas ukazuje pozici a délku projektu. Přiblížení mění měřítko časové osy, celková hlasitost úroveň celého mixu."
+  ],
+  [
+   "Uspořádání stop",
+   "Přetažením štítku „Začátek“ stopu posunete v čase, nebo začátek zadejte v sekundách. Tlačítka vedle názvu stopy ji posunou nahoru či dolů, zduplikují nebo odstraní."
+  ],
+  [
+   "Hlasitost, panoráma a prolínání",
+   "Ztlumit ztlumí stopu, Sólo přehrává jen sólové stopy. Hlas. a Panoráma nastavují úroveň a pozici ve stereu. Náběh a doznění se nastavují v sekundách nebo tažením úchytů na okrajích vlny."
+  ],
+  [
+   "Zkracování a vystřihování",
+   "Tažením po vlně vyberte část. „Ponechat jen výběr“ zkrátí stopu na ni, „Vystřihnout výběr“ ji odstraní a spojí zbytek. „Normalizovat“ zvýší úroveň na nejvyšší bezpečnou hodnotu, „Zrušit všechny úpravy“ obnoví původní soubor."
+  ],
+  [
+   "Export",
+   "Export uloží mix jako WAV nebo MP3 (s volbou datového toku), nebo každou stopu jako samostatný soubor; soubor zní přesně jako přehrávání. Projekt můžete také uložit a později otevřít přes Import."
+  ],
+  [
+   "Zpět, deník a automatické ukládání",
+   "Zpět a Znovu fungují pro každou úpravu; Deník ukazuje akce a chyby. Práce se automaticky ukládá v prohlížeči: „Obnovit neuloženou práci“ v okně Importu ji vrátí."
+  ],
+  [
+   "Klávesové zkratky",
+   "Mezerník — přehrát / pauza; ← / → — posun o 5 sekund; Ctrl+Z — zpět; Ctrl+Y — znovu."
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Menambah dan merekam trek",
+   "Di kartu “Pengaturan” jatuhkan berkas audio ke area unggah atau klik area itu untuk memilihnya, atau tekan “Rekam” untuk merekam trek baru dari mikrofon yang dipilih di sebelahnya. “Bersihkan semua” menghapus semua trek."
+  ],
+  [
+   "Suara dari video",
+   "Buka atau seret berkas video (MP4, WebM, MKV, MOV) seperti berkas suara: suaranya menjadi trek baru. Dari aplikasi lain, kirim video dan centang “Suara dari video”."
+  ],
+  [
+   "Pemutaran",
+   "Putar, Jeda dan Henti ada di bagian atas kartu “Trek”; waktu menunjukkan posisi dan panjang proyek. Zoom mengubah skala garis waktu, volume utama mengubah level seluruh campuran."
+  ],
+  [
+   "Menata trek",
+   "Seret label “Mulai” sebuah trek untuk menggesernya dalam waktu, atau ketik awalnya dalam detik. Tombol di samping nama trek memindahkannya ke atas atau ke bawah, menggandakan atau menghapusnya."
+  ],
+  [
+   "Volume, panning dan fade",
+   "Bisukan membisukan trek, Solo hanya memutar trek solo. Vol. dan Pan mengatur level dan posisi stereo. Fade-in dan fade-out diatur dalam detik atau dengan menyeret pegangan di tepi gelombang."
+  ],
+  [
+   "Memangkas dan memotong",
+   "Seret di atas gelombang untuk memilih bagian. “Simpan hanya pilihan” memangkas trek ke bagian itu, “Potong pilihan” menghapusnya dan menyambung sisanya. “Normalisasi” menaikkan level ke nilai aman tertinggi, “Atur ulang semua suntingan” mengembalikan berkas asli."
+  ],
+  [
+   "Ekspor",
+   "Ekspor menyimpan campuran sebagai WAV atau MP3 (dengan pilihan bitrate) atau setiap trek sebagai berkas terpisah; berkas terdengar persis seperti pemutaran. Anda juga dapat menyimpan proyek dan membukanya nanti dengan Impor."
+  ],
+  [
+   "Urungkan, jurnal dan simpan otomatis",
+   "Urungkan dan Ulangi berlaku untuk setiap suntingan; Jurnal mencatat tindakan dan galat. Pekerjaan Anda tersimpan otomatis di peramban: “Pulihkan pekerjaan yang belum disimpan” di jendela Impor mengembalikannya."
+  ],
+  [
+   "Pintasan papan ketik",
+   "Spasi — putar / jeda; ← / → — geser 5 detik; Ctrl+Z — urungkan; Ctrl+Y — ulangi."
+  ]
+ ]
+}

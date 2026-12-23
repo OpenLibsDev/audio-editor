@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Sávok hozzáadása és felvétele",
+   "A „Beállítások” kártyán húzza a hangfájlokat a feltöltési területre, vagy kattintson rá a kiválasztásukhoz, vagy nyomja meg a „Felvétel” gombot, hogy új sávot vegyen fel a mellette kiválasztott mikrofonnal. A „Minden törlése” eltávolítja az összes sávot."
+  ],
+  [
+   "Hang videóból",
+   "Nyisson meg vagy húzzon ide egy videófájlt (MP4, WebM, MKV, MOV) ugyanúgy, mint egy hangfájlt: a hangja új sáv lesz. Egy másik alkalmazásból küldjön videót, és jelölje be: „Hang a videóból”."
+  ],
+  [
+   "Lejátszás",
+   "A Lejátszás, Szünet és Leállítás a „Sávok” kártya tetején van; az idő a pozíciót és a projekt hosszát mutatja. A nagyítás az idővonal léptékét, a fő hangerő az egész keverék szintjét állítja."
+  ],
+  [
+   "Sávok elrendezése",
+   "Húzza egy sáv „Kezdés” címkéjét az időbeli áthelyezéshez, vagy adja meg a kezdést másodpercben. A sáv neve melletti gombok fel- vagy lefelé mozgatják, megkettőzik vagy eltávolítják."
+  ],
+  [
+   "Hangerő, panoráma és úsztatás",
+   "A Némítás elnémít egy sávot, a Szóló csak a szóló sávokat játssza. A Hangerő és a Panoráma a szintet és a sztereó helyzetet állítja. A felúsztatás és leúsztatás másodpercben állítható, vagy a hullámforma szélein lévő fogantyúk húzásával."
+  ],
+  [
+   "Vágás és kivágás",
+   "Húzzon végig a hullámformán egy rész kijelöléséhez. A „Csak a kijelölés megtartása” arra vágja a sávot, a „Kijelölés kivágása” eltávolítja és összeilleszti a többit. A „Normalizálás” a legmagasabb biztonságos szintre emeli, a „Minden szerkesztés visszaállítása” visszaadja az eredeti fájlt."
+  ],
+  [
+   "Exportálás",
+   "Az Exportálás WAV vagy MP3 formátumban menti a keveréket (bitráta választással), vagy minden sávot külön fájlba; a fájl pontosan úgy szól, mint a lejátszás. A projektet is mentheti, és később az Importálással megnyithatja."
+  ],
+  [
+   "Visszavonás, napló és automatikus mentés",
+   "A Visszavonás és az Újra minden szerkesztésnél működik; a Napló a műveleteket és hibákat mutatja. A munka automatikusan mentődik a böngészőben: az Importálás ablak „Nem mentett munka visszaállítása” gombja visszahozza."
+  ],
+  [
+   "Billentyűparancsok",
+   "Szóköz — lejátszás / szünet; ← / → — ugrás 5 másodpercet; Ctrl+Z — visszavonás; Ctrl+Y — újra."
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Adăugarea și înregistrarea pistelor",
+   "În cardul „Setări” trageți fișiere audio în zona de încărcare sau faceți clic pe ea pentru a le alege, ori apăsați „Înregistrare” pentru a înregistra o pistă nouă de la microfonul ales alături. „Șterge tot” elimină toate pistele."
+  ],
+  [
+   "Sunet dintr-un video",
+   "Deschideți sau trageți un fișier video (MP4, WebM, MKV, MOV) ca pe unul audio: sunetul lui devine o pistă nouă. Din altă aplicație trimiteți un video și bifați „Sunetul din videoclip”."
+  ],
+  [
+   "Redare",
+   "Redare, Pauză și Stop sunt în partea de sus a cardului „Piste”; timpul arată poziția și durata proiectului. Zoomul schimbă scara axei timpului, volumul general nivelul întregului mix."
+  ],
+  [
+   "Aranjarea pistelor",
+   "Trageți eticheta „Început” a unei piste pentru a o muta în timp sau introduceți startul în secunde. Butoanele de lângă numele pistei o mută mai sus sau mai jos, o duplică sau o elimină."
+  ],
+  [
+   "Volum, panoramare și estompări",
+   "Fără sunet oprește sunetul unei piste, Solo redă doar pistele solo. Vol. și Panoramare stabilesc nivelul și poziția stereo. Creșterea și estomparea se setează în secunde sau trăgând mânerele de la marginile formei de undă."
+  ],
+  [
+   "Scurtare și decupare",
+   "Trageți pe forma de undă pentru a selecta o parte. „Păstrează doar selecția” scurtează pista la ea, „Decupează selecția” o elimină și unește restul. „Normalizare” ridică nivelul la cea mai mare valoare sigură, „Resetează toate modificările” restaurează fișierul original."
+  ],
+  [
+   "Export",
+   "Exportul salvează mixul ca WAV sau MP3 (cu alegerea ratei de biți) ori fiecare pistă ca fișier separat; fișierul sună exact ca redarea. Puteți și salva proiectul și îl puteți deschide mai târziu cu Import."
+  ],
+  [
+   "Anulare, jurnal și salvare automată",
+   "Anulare și Refacere funcționează pentru fiecare modificare; Jurnalul arată acțiunile și erorile. Munca se salvează automat în browser: „Restaurează lucrul nesalvat” din fereastra Import o readuce."
+  ],
+  [
+   "Comenzi rapide de la tastatură",
+   "Spațiu — redare / pauză; ← / → — salt de 5 secunde; Ctrl+Z — anulare; Ctrl+Y — refacere."
+  ]
+ ]
+}

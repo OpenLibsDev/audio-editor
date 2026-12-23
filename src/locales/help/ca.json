@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Afegir i enregistrar pistes",
+   "A la targeta «Paràmetres» deixeu anar fitxers d’àudio a la zona de càrrega o feu-hi clic per triar-los, o premeu «Enregistra» per enregistrar una pista nova amb el micròfon triat al costat. «Esborra-ho tot» elimina totes les pistes."
+  ],
+  [
+   "So d’un vídeo",
+   "Obriu o arrossegueu un fitxer de vídeo (MP4, WebM, MKV, MOV) com un de so: el seu so es converteix en una pista nova. Des d’una altra aplicació, envieu un vídeo i marqueu «So del vídeo»."
+  ],
+  [
+   "Reproducció",
+   "Reprodueix, Pausa i Atura són a dalt de la targeta «Pistes»; el temps mostra la posició i la durada del projecte. El zoom canvia l’escala de la línia de temps i el volum general el nivell de tota la mescla."
+  ],
+  [
+   "Col·locar les pistes",
+   "Arrossegueu l’etiqueta «Inici» d’una pista per moure-la en el temps o escriviu l’inici en segons. Els botons al costat del nom de la pista la pugen o la baixen, la dupliquen o l’eliminen."
+  ],
+  [
+   "Volum, panoràmica i fosos",
+   "Silencia silencia una pista i Solo només reprodueix les pistes en solo. Vol. i Panoràmica fixen el nivell i la posició estèreo. El fos d’entrada i de sortida es fixa en segons o arrossegant les nanses dels extrems de la forma d’ona."
+  ],
+  [
+   "Retallar i tallar",
+   "Arrossegueu sobre la forma d’ona per seleccionar una part. «Conserva només la selecció» retalla la pista a aquesta part, «Talla la selecció» l’elimina i uneix la resta. «Normalitza» puja el nivell al màxim segur i «Restableix totes les edicions» recupera el fitxer original."
+  ],
+  [
+   "Exportar",
+   "Exporta desa la mescla en WAV o MP3 (amb elecció de la taxa de bits) o cada pista en un fitxer a part; el fitxer sona exactament com la reproducció. També podeu desar el projecte i obrir-lo més tard amb Importa."
+  ],
+  [
+   "Desfer, diari i desament automàtic",
+   "Desfés i Refés funcionen per a cada edició; el Diari mostra accions i errors. La feina es desa automàticament al navegador: «Restaura la feina no desada» a la finestra Importa la recupera."
+  ],
+  [
+   "Dreceres de teclat",
+   "Espai — reproduir / pausa; ← / → — moure’s 5 segons; Ctrl+Z — desfer; Ctrl+Y — refer."
+  ]
+ ]
+}
