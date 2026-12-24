@@ -107,9 +107,9 @@ The whole app in a page of yours: Bootstrap 5.3 for the look, an import map for 
       "imagetracerjs": "https://cdn.jsdelivr.net/npm/imagetracerjs@1.2.6/+esm",
       "jspdf": "https://cdn.jsdelivr.net/npm/jspdf@4.2.1/+esm",
       "tone": "https://esm.sh/tone@15.5.66",
-      "wavesurfer.js": "https://unpkg.com/wavesurfer.js@7.12.12/dist/wavesurfer.esm.js",
-      "wavesurfer.js/dist/plugins/regions.esm.js": "https://unpkg.com/wavesurfer.js@7.12.12/dist/plugins/regions.esm.js",
-      "wavesurfer.js/dist/plugins/timeline.esm.js": "https://unpkg.com/wavesurfer.js@7.12.12/dist/plugins/timeline.esm.js"
+      "wavesurfer.js": "https://cdn.jsdelivr.net/npm/wavesurfer.js@7.12.12/dist/wavesurfer.esm.js",
+      "wavesurfer.js/dist/plugins/regions.esm.js": "https://cdn.jsdelivr.net/npm/wavesurfer.js@7.12.12/dist/plugins/regions.esm.js",
+      "wavesurfer.js/dist/plugins/timeline.esm.js": "https://cdn.jsdelivr.net/npm/wavesurfer.js@7.12.12/dist/plugins/timeline.esm.js"
     }
   }
   </script>
