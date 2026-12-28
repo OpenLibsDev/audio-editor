@@ -6,6 +6,13 @@
 
 [Live app](https://openlibs.dev/en/app/audio-editor/) · [Documentation](https://openlibs.dev/en/lib/audio-editor/) · [Demo page](demo/index.html) · [npm](https://www.npmjs.com/package/@openlibsdev/audio-editor) · [All OpenLibs libraries](https://openlibs.dev/en/lib/)
 
+<a href="https://openlibs.dev/en/app/audio-editor/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenLibsDev/audio-editor/main/.github/screenshots/dark.png">
+    <img src="https://raw.githubusercontent.com/OpenLibsDev/audio-editor/main/.github/screenshots/light.png" alt="Audio editor: the app" width="880">
+  </picture>
+</a>
+
 `@openlibsdev/audio-editor` is the code of the free [Audio editor](https://openlibs.dev/en/app/audio-editor/) app on OpenLibs, in two parts:
 
 - **the library** — `import AudioEditor from "@openlibsdev/audio-editor"`: an ES module with no interface and no texts, for your own UI;
